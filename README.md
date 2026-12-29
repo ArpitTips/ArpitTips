@@ -8,7 +8,7 @@ Koi mushkil shabd nahi. Bas seedhi baat, step by step.
 
 ---
 
-- 🎬 **Long videos** — roz ek badi baat, poori kahani ke saath
+- 🎬 **Long videos** — badi baat, poori kahani ke saath
 - 📱 **Shorts aur reels** — roz chhoti mazedaar baatein
 
 ---
