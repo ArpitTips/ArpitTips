@@ -8,8 +8,8 @@ Koi mushkil shabd nahi. Bas seedhi baat, step by step.
 
 ---
 
-- 🎬 **Daily 1 long video** — roz ek badi baat, poori kahani ke saath
-- 📱 **Daily 3 Shorts aur reels** — roz teen chhoti mazedaar baatein
+- 🎬 **Long videos** — roz ek badi baat, poori kahani ke saath
+- 📱 **Shorts aur reels** — roz chhoti mazedaar baatein
 
 ---
 
